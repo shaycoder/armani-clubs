@@ -1,0 +1,56 @@
+.hero-section {
+    background: linear-gradient(360deg, $black, #004523, $black);
+    @mixin atMedium {
+        background: linear-gradient(90deg, $black, #004523, $black);
+    }
+    width: 100vw;
+    height: 100vh;
+    color: $white;
+    position: relative;
+
+    img {
+        width: 150px;
+        @mixin forSmall {
+            width: 120px;
+        }
+        position: absolute;
+        top: 0;
+        left: 0;
+    }  
+
+    &__desc {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        height: 100%;       
+
+        h1 {
+            color: white;
+            padding: 2rem;
+            font-size: 2rem;
+            @mixin atMedium {
+                font-size: 3rem;
+            }
+            letter-spacing: 1.2;
+            text-align: center;
+        }
+        
+        p {
+            color: white;
+            font-size: 1.2rem;
+            padding: 2rem;
+            @mixin atMedium {
+                font-size: 1.5rem;
+            }
+            max-width: 900px;
+        }
+
+        ul li {
+            color: $white;
+            font-size: 1.25rem;
+        }
+        
+    }
+    
+}

@@ -1,0 +1,95 @@
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    overflow-x: hidden; 
+    max-width: 100%;
+}
+
+body {
+    font-family: 'Nunito Sans', serif;
+}
+
+img {
+    max-width: 100%;
+    height: auto; 
+}
+
+a {
+    text-decoration: none;  
+    font-size: 1.35rem;
+}
+
+h1, h2 {
+    margin: 0;
+    padding: 0;
+}
+
+h1, h2, h3, .text-bold {
+    font-family: 'Times New Roman', serif;
+}
+
+h2 {
+    text-align: center;
+    margin: 1.2rem 0 0 0;
+    font-size: 1.6rem;
+    @mixin atMedium {
+        font-size: 2.2rem;
+    }
+}
+
+p {
+    font-size: 1.15rem;
+    @mixin atMedium {
+        font-size: 1.25rem;
+    }
+    color: $black;
+}
+
+ul {
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+}
+
+ul li {
+    font-family: 'Lato', sans-serif;
+    padding: 10px;
+    font-size: 1.05rem;
+    line-height: 1.6;
+
+    @mixin atMedium {
+        font-size: 1.1rem;
+    }
+    color: $black;
+    font-weight: 500;
+
+}
+
+.mt-2 {
+    margin-top: 2rem !important;
+}
+
+.fas {
+    color: $gold;
+}
+
+.gold-text {
+    @mixin goldGradient;
+}
+
+hr {
+    width: 30%;
+    @mixin atMedium {
+        width: 25%;
+    }
+    text-align: center;
+    border: 2px solid $gold;
+    border-radius: 25px;
+}
+
+.fa-clr, .text-bold, .fa-star {
+    font-size: 1.4rem;
+    @mixin goldGradient;
+}

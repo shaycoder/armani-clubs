@@ -1,0 +1,62 @@
+footer {
+    background-color: $black;
+
+    p {
+        font-size: 1rem;
+        @mixin atMedium {
+            font-size: 1.15rem;
+        }
+        color: $white;
+    }
+
+    .footer {
+        display: grid;
+        @mixin atMedium {
+            grid-template-columns: repeat(2, 1fr);
+        }
+        grid-gap: 2rem;
+    
+        &__top {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+    
+            img {
+                width: 150px;
+                @mixin forSmall {
+                    width: 120px;
+                    margin: .7rem;
+                }
+            }
+        }
+    
+        &__info {
+            display: flex;
+            flex-direction: column;
+            grid-gap: 3rem;
+            padding-inline: 2rem;
+            @mixin atMedium {
+                padding-inline: 6rem;
+            }        
+    
+            & > div {
+                display: flex;
+                gap: 2rem;
+                p {
+                    color: $white;
+                    margin-top: .3rem;
+                }
+                span {
+                    margin-top: .5rem;
+                }
+               
+            }
+        }
+    }
+    
+    .footer-text {
+        text-align: center;
+        padding: 10px 0;
+    }
+}

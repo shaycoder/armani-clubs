@@ -1,0 +1,42 @@
+.users {
+    &__two-layout {
+        display: grid;
+        @mixin atMedium {
+            grid-template-columns: repeat(2, 1fr);
+        }
+        grid-gap: 2rem;
+
+        div {
+            padding: 1rem;
+            @mixin atMedium {
+                padding: 3rem;
+            }
+        }
+    }
+}
+
+.platinum {
+    background: linear-gradient(360deg, $black, #004523, $black);
+    @mixin atMedium {
+        background: linear-gradient(90deg, $black, #004523, $black);
+    }
+
+    h2, div, p, ul li {
+        color: $white;
+    }
+}
+
+.gold, .solitaire {
+    h2 {
+        @mixin textGradient;
+        @mixin forSmall {
+            font-size: 1.8rem;
+        }
+    }
+}
+
+.gold, .platinum, .solitaire {
+    p:first-of-type {
+        margin-top: 3rem;
+    }
+}
